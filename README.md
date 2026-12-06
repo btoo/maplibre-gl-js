@@ -1,1 +1,1 @@
-Visual reproduction assets for MapLibre GL JS. JavaScript bundles built from 336d8cc6b051d6318307efe59d84fdb4f40df86a using npm run build-prod. See LICENSE.txt.
+Visual reproduction assets for MapLibre GL JS. JavaScript bundles built from 8b2ba84c1ab8f4aafea502bef10559f25dc675c4 using npm run build-prod. See LICENSE.txt.
